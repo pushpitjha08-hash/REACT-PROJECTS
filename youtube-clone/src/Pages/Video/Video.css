@@ -1,0 +1,9 @@
+.play-container{
+    display:flex;
+    justify-content: space-between;
+   
+    padding-left: 2%;
+    
+    flex-wrap:wrap;  
+}
+

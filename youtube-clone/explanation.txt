@@ -1,0 +1,5 @@
+  'small sidebar' class is used to hide the sidebar content like home,music,sports etc on website. (Sidebar.jsx)
+
+
+
+

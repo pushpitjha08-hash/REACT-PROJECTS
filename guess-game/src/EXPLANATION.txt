@@ -1,0 +1,46 @@
+extends Component means App inherits all React component features.
+
+
+
+constructor(props) {
+    super(props)
+    this.state = { term: '' }
+
+    this.handleChange = this.handleChange.bind(this)
+}
+
+=> Without binding, this inside handleChange() may become undefined. binding ensures this=App.component. 
+
+super(props) calls the parent (component) constructor.
+
+term:''  stores whatever the user types.
+
+handleChange(event) {
+    this.setState({
+        [event.target.name]: event.target.value 
+    }) }  
+
+for example:
+if user enters 7, 
+state updates i.e. 
+
+this.setState({
+    term: "7"
+})
+
+[event.target.name] is a computed property name.
+
+flowchart:
+
+User types
+      ↓
+handleChange()
+      ↓
+setState()
+      ↓
+State updates
+      ↓
+UI re-renders
+then the value is sent to result which gives final output.
+
+

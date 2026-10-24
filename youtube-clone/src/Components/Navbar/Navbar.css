@@ -1,0 +1,41 @@
+nav{ 
+    position:fixed;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    background-color: #fff;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    top:0;
+    left:0;
+    right:0;
+    z-index:1000;
+}
+
+.nav-left .menu-icon{
+    width:24px;
+    margin-right:25px;
+    cursor: pointer;
+}
+.nav-left .logo{
+    width:100px;
+}
+.nav-middle .search-box{
+    display:flex;
+    align-items:center;
+    margin-right:15px;
+    width:100%;
+    border:1px solid blue;
+    border-radius:2px;
+    padding:5px 10px;
+}
+.nav-middle .search-box input{
+    border:none;
+    outline:none;
+    
+}
+.nav-right img{
+    width:24px;
+    margin-right:20px;
+    cursor: pointer;
+}
